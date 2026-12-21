@@ -42,10 +42,13 @@ gcc scenario1_thread.c -o scenario1_thread -pthread
 ./scenario1_thread
 ```
 
-## Learning Outcomes
+Folder Structure
 
-After completing these scenarios, I understood how to create and manage threads using Pthreads in C. I learned how `pthread_create()` starts a new thread and how `pthread_join()` synchronizes thread execution. I also explored concurrent execution, passing arguments through pointers, and the differences between sequential and parallel processing.
-
-## Conclusion
-
-The exercises provided practical experience with POSIX Threads and demonstrated how multithreading allows multiple tasks to execute concurrently. They also helped me understand synchronization and the potential performance benefits of parallel execution.
+week11/
+├── README.md
+├── scenario1_thread.c
+├── scenario2_join.c
+├── scenario3_concurrent.c
+├── scenario4_arguments.c
+├── scenario5_sequential.c
+└── scenario6_parallel.c
