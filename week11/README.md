@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This week focuses on POSIX Threads (Pthreads) in C programming. It explores thread creation, synchronization, concurrent execution, passing arguments to threads, and sequential versus parallel execution.
+This week focuses on POSIX Threads (Pthreads) in C programming. It covers thread creation, synchronization, concurrent execution, passing arguments to threads, and sequential versus parallel execution.
 
 ## Scenarios
 
@@ -35,15 +35,16 @@ Run the compiled program using:
 ./output_name
 ```
 
-Example:
+### Example
 
 ```bash
 gcc scenario1_thread.c -o scenario1_thread -pthread
 ./scenario1_thread
 ```
 
-Folder Structure
+## Folder Structure
 
+```text
 week11/
 ├── README.md
 ├── scenario1_thread.c
@@ -52,3 +53,4 @@ week11/
 ├── scenario4_arguments.c
 ├── scenario5_sequential.c
 └── scenario6_parallel.c
+```
